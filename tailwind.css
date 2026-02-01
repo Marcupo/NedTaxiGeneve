@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@source "./index.html";
+@source "./src/**/*.{js,ts,jsx,tsx,css}";
+@theme {
+  --breakpoint-xss: 351px;
+  --breakpoint-xs: 402px;
+  --breakpoint-smm: 956px;
+}
+@custom-variant dark (&:is(.dark &));

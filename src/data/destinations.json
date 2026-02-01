@@ -1,0 +1,2130 @@
+[
+  {
+    "slug": "aire-la-ville",
+    "img": "/destinations_img/aire-la-ville.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Aire-la-Ville : Service de Transport de Qualité",
+        "description": "Aire-la-Ville : Tranquillité champêtre à portée de taxi. Laissez-nous vous conduire vers ce havre de paix où nature et sérénité se rejoignent."
+      },
+      "en": {
+        "title": "Geneva Taxi Aire-la-Ville: Reliable 7-Seater Transport Service",
+        "description": "Aire-la-Ville: Countryside tranquility just a taxi ride away. Let us drive you to this peaceful haven where nature and serenity meet."
+      },
+      "de": {
+        "title": "Taxi Genf Aire-la-Ville: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Aire-la-Ville: Ländliche Ruhe, nur eine Taxifahrt entfernt. Lassen Sie sich von uns in dieses friedliche Refugium bringen, wo Natur und Gelassenheit sich vereinen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Aire-la-Ville",
+      "en": "Geneva to Aire-la-Ville",
+      "de": "Genf nach Aire-la-Ville"
+    },
+    "description": {
+      "fr": "Aire-la-Ville : Tranquillité champêtre à portée de taxi. Laissez-nous vous conduire vers ce havre de paix où nature et sérénité se rejoignent.",
+      "en": "Aire-la-Ville: Countryside tranquility just a taxi ride away. Let us drive you to this peaceful haven where nature and serenity meet.",
+      "de": "Aire-la-Ville: Ländliche Ruhe, nur eine Taxifahrt entfernt. Lassen Sie sich von uns in dieses friedliche Refugium bringen, wo Natur und Gelassenheit sich vereinen."
+    },
+    "titles": {
+      "fr": "Taxi Genève Aire-la-Ville : Service de Taxi de Qualité",
+      "en": "Geneva Taxi Aire-la-Ville: Quality Taxi Service",
+      "de": "Taxi Genf Aire-la-Ville: Qualitativer Taxiservice"
+    },
+    "contentFiles": {
+      "fr": "destinations/aire-la-ville.mdx",
+      "en": "destinations/aire-la-ville.en.mdx",
+      "de": "destinations/aire-la-ville.de.mdx"
+    }
+  },
+  {
+    "slug": "annecy",
+    "img": "/destinations_img/annecy.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Annecy : Service de Transport de Qualité",
+        "description": "Annecy : Découvrez cette ville pittoresque au bord du lac, ses canaux, ses montagnes environnantes, sa vieille ville médiévale et sa cuisine délicieuse. Explorez Annecy en taxi."
+      },
+      "en": {
+        "title": "Geneva Taxi Annecy: Reliable 7-Seater Transport Service",
+        "description": "Annecy: Discover this picturesque lakeside town, its canals, surrounding mountains, medieval old town, and delicious cuisine. Explore Annecy by taxi."
+      },
+      "de": {
+        "title": "Taxi Genf Annecy: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Annecy: Entdecken Sie diese malerische Stadt am See, ihre Kanäle, umliegenden Berge, die mittelalterliche Altstadt und köstliche Küche. Erkunden Sie Annecy mit dem Taxi."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Annecy",
+      "en": "Geneva to Annecy",
+      "de": "Genf nach Annecy"
+    },
+    "description": {
+      "fr": "Annecy : Découvrez cette ville pittoresque au bord du lac, ses canaux, ses montagnes environnantes, sa vieille ville médiévale et sa cuisine délicieuse. Explorez Annecy en taxi.",
+      "en": "Annecy: Discover this picturesque lakeside town, its canals, surrounding mountains, medieval old town, and delicious cuisine. Explore Annecy by taxi.",
+      "de": "Annecy: Entdecken Sie diese malerische Stadt am See, ihre Kanäle, umliegenden Berge, die mittelalterliche Altstadt und köstliche Küche. Erkunden Sie Annecy mit dem Taxi."
+    },
+    "titles": {
+      "fr": "Taxi Genève Annecy : Service de Taxi de Qualité",
+      "en": "Geneva Taxi Annecy: Quality Taxi Service",
+      "de": "Taxi Genf Annecy: Qualitativer Taxiservice"
+    },
+    "contentFiles": {
+      "fr": "destinations/annecy.mdx",
+      "en": "destinations/annecy.en.mdx",
+      "de": "destinations/annecy.de.mdx"
+    }
+  },
+  {
+    "slug": "annemasse",
+    "img": "/destinations_img/annemasse.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Annemasse : Service de Transport de Qualité",
+        "description": "Annemasse : Découvrez cette ville frontalière française, son ambiance animée, ses marchés, ses parcs verdoyants et sa proximité avec Genève. Explorez Annemasse en taxi."
+      },
+      "en": {
+        "title": "Geneva Taxi Annemasse: Reliable 7-Seater Transport Service",
+        "description": "Annemasse: Discover this French border town, its lively atmosphere, markets, green parks, and its proximity to Geneva. Explore Annemasse by taxi."
+      },
+      "de": {
+        "title": "Taxi Genf Annemasse: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Annemasse: Entdecken Sie diese französische Grenzstadt, ihre lebhafte Atmosphäre, Märkte, grünen Parks und die Nähe zu Genf. Erkunden Sie Annemasse mit dem Taxi."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Annemasse",
+      "en": "Geneva to Annemasse",
+      "de": "Genf nach Annemasse"
+    },
+    "description": {
+      "fr": "Annemasse : Découvrez cette ville frontalière française, son ambiance animée, ses marchés, ses parcs verdoyants et sa proximité avec Genève. Explorez Annemasse en taxi.",
+      "en": "Annemasse: Discover this French border town, its lively atmosphere, markets, green parks, and its proximity to Geneva. Explore Annemasse by taxi.",
+      "de": "Annemasse: Entdecken Sie diese französische Grenzstadt, ihre lebhafte Atmosphäre, Märkte, grünen Parks und die Nähe zu Genf. Erkunden Sie Annemasse mit dem Taxi."
+    },
+    "titles": {
+      "fr": "Taxi Genève Annemasse : Service de Transport Fiable",
+      "en": "Geneva Taxi Annemasse: Reliable Taxi Service",
+      "de": "Taxi Genf Annemasse: Zuverlässiger Taxiservice"
+    },
+    "contentFiles": {
+      "fr": "destinations/annemasse.mdx",
+      "en": "destinations/annemasse.en.mdx",
+      "de": "destinations/annemasse.de.mdx"
+    }
+  },
+  {
+    "slug": "avoriaz",
+    "img": "/destinations_img/avoriaz.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Avoriaz : Service de Transport de Qualité",
+        "description": "Avoriaz : Évasion alpine en transfert privé. Optez pour nos services de transport et découvrez ce village de montagne captivant avec confort."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Avoriaz: Reliable 7-Seater Transport Service",
+        "description": "Avoriaz: Alpine getaway by private transfer. Choose our transport services and discover this captivating mountain village in comfort."
+      },
+      "de": {
+        "title": "Privattransfer Genf Avoriaz: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Avoriaz: Alpen-Ausflug per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses faszinierende Bergdorf mit Komfort."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Avoriaz",
+      "en": "Geneva to Avoriaz",
+      "de": "Genf nach Avoriaz"
+    },
+    "description": {
+      "fr": "Avoriaz : Évasion alpine en transfert privé. Optez pour nos services de transport et découvrez ce village de montagne captivant avec confort.",
+      "en": "Avoriaz: Alpine getaway by private transfer. Choose our transport services and discover this captivating mountain village in comfort.",
+      "de": "Avoriaz: Alpen-Ausflug per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses faszinierende Bergdorf mit Komfort."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Avoriaz : Transferts Confortables",
+      "en": "Geneva Private Transfer Avoriaz: Comfortable Transfers",
+      "de": "Privattransfer Genf Avoriaz: Bequeme Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/avoriaz.mdx",
+      "en": "destinations/avoriaz.en.mdx",
+      "de": "destinations/avoriaz.de.mdx"
+    }
+  },
+  {
+    "slug": "chamonix",
+    "img": "/destinations_img/chamonix.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Chamonix : Service de Transport de Qualité",
+        "description": "Chamonix : Aventure alpine en transfert privé. Laissez-nous vous guider vers ce joyau des Alpes pour une expérience montagnarde mémorable."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Chamonix: Reliable 7-Seater Transport Service",
+        "description": "Chamonix: Alpine adventure by private transfer. Let us guide you to this gem of the Alps for a memorable mountain experience."
+      },
+      "de": {
+        "title": "Privattransfer Genf Chamonix: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Chamonix: Alpines Abenteuer per Privattransfer. Lassen Sie sich von uns zu diesem Juwel der Alpen für ein unvergessliches Bergerlebnis führen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Chamonix",
+      "en": "Geneva to Chamonix",
+      "de": "Genf nach Chamonix"
+    },
+    "description": {
+      "fr": "Chamonix : Aventure alpine en transfert privé. Laissez-nous vous guider vers ce joyau des Alpes pour une expérience montagnarde mémorable.",
+      "en": "Chamonix: Alpine adventure by private transfer. Let us guide you to this gem of the Alps for a memorable mountain experience.",
+      "de": "Chamonix: Alpines Abenteuer per Privattransfer. Lassen Sie sich von uns zu diesem Juwel der Alpen für ein unvergessliches Bergerlebnis führen."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Chamonix : Votre Partenaire de Voyage",
+      "en": "Geneva Private Transfer Chamonix: Your Travel Partner",
+      "de": "Privattransfer Genf Chamonix: Ihr Reisepartner"
+    },
+    "contentFiles": {
+      "fr": "destinations/chamonix.mdx",
+      "en": "destinations/chamonix.en.mdx",
+      "de": "destinations/chamonix.de.mdx"
+    }
+  },
+  {
+    "slug": "chevry",
+    "img": "/destinations_img/chevry.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Chevry : Service de Transport de Qualité",
+        "description": "Chevry : Charme champêtre à portée de taxi. Voyagez avec aisance vers ce coin de tranquillité et découvrez son authenticité."
+      },
+      "en": {
+        "title": "Geneva Taxi Chevry: Reliable 7-Seater Transport Service",
+        "description": "Chevry: Countryside charm just a taxi ride away. Travel easily to this peaceful corner and discover its authenticity."
+      },
+      "de": {
+        "title": "Taxi Genf Chevry: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Chevry: Ländlicher Charme nur eine Taxifahrt entfernt. Reisen Sie bequem zu dieser ruhigen Ecke und entdecken Sie ihre Authentizität."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Chevry",
+      "en": "Geneva to Chevry",
+      "de": "Genf nach Chevry"
+    },
+    "description": {
+      "fr": "Chevry : Charme champêtre à portée de taxi. Voyagez avec aisance vers ce coin de tranquillité et découvrez son authenticité.",
+      "en": "Chevry: Countryside charm just a taxi ride away. Travel easily to this peaceful corner and discover its authenticity.",
+      "de": "Chevry: Ländlicher Charme nur eine Taxifahrt entfernt. Reisen Sie bequem zu dieser ruhigen Ecke und entdecken Sie ihre Authentizität."
+    },
+    "titles": {
+      "fr": "Taxi Genève Chevry : Transferts Pratiques",
+      "en": "Geneva Taxi Chevry: Convenient Transfers",
+      "de": "Taxi Genf Chevry: Praktische Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/chevry.mdx",
+      "en": "destinations/chevry.en.mdx",
+      "de": "destinations/chevry.de.mdx"
+    }
+  },
+  {
+    "slug": "collonges",
+    "img": "/destinations_img/collonges.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Collonges : Service de Transport de Qualité",
+        "description": "Collonges : Sérénité villageoise en taxi. Optez pour nos services de transport et découvrez ce havre de paix rural avec confort."
+      },
+      "en": {
+        "title": "Geneva Taxi Collonges: Reliable 7-Seater Transport Service",
+        "description": "Collonges: Village serenity by taxi. Choose our transport services and discover this rural haven in comfort."
+      },
+      "de": {
+        "title": "Taxi Genf Collonges: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Collonges: Dorf-Idylle per Taxi. Wählen Sie unseren Transportservice und entdecken Sie dieses ländliche Refugium mit Komfort."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Collonges",
+      "en": "Geneva to Collonges",
+      "de": "Genf nach Collonges"
+    },
+    "description": {
+      "fr": "Collonges : Sérénité villageoise en taxi. Optez pour nos services de transport et découvrez ce havre de paix rural avec confort.",
+      "en": "Collonges: Village serenity by taxi. Choose our transport services and discover this rural haven in comfort.",
+      "de": "Collonges: Dorf-Idylle per Taxi. Wählen Sie unseren Transportservice und entdecken Sie dieses ländliche Refugium mit Komfort."
+    },
+    "titles": {
+      "fr": "Taxi Genève Collonges : Voyage en Toute Sérénité",
+      "en": "Geneva Taxi Collonges: Serene Journey",
+      "de": "Taxi Genf Collonges: Ruhige Reise"
+    },
+    "contentFiles": {
+      "fr": "destinations/collonges.mdx",
+      "en": "destinations/collonges.en.mdx",
+      "de": "destinations/collonges.de.mdx"
+    }
+  },
+  {
+    "slug": "courchevel",
+    "img": "/destinations_img/courchevel.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Courchevel : Service de Transport de Qualité",
+        "description": "Courchevel : Luxe alpin en transfert privé. Laissez-nous vous conduire vers ce paradis des sports d'hiver pour une expérience haut de gamme."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Courchevel: Reliable 7-Seater Transport Service",
+        "description": "Courchevel: Alpine luxury by private transfer. Let us drive you to this winter sports paradise for a premium experience."
+      },
+      "de": {
+        "title": "Privattransfer Genf Courchevel: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Courchevel: Alpenluxus per Privattransfer. Lassen Sie sich von uns in dieses Wintersportparadies für ein hochwertiges Erlebnis fahren."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Courchevel",
+      "en": "Geneva to Courchevel",
+      "de": "Genf nach Courchevel"
+    },
+    "description": {
+      "fr": "Courchevel : Luxe alpin en transfert privé. Laissez-nous vous conduire vers ce paradis des sports d'hiver pour une expérience haut de gamme.",
+      "en": "Courchevel: Alpine luxury by private transfer. Let us drive you to this winter sports paradise for a premium experience.",
+      "de": "Courchevel: Alpenluxus per Privattransfer. Lassen Sie sich von uns in dieses Wintersportparadies für ein hochwertiges Erlebnis fahren."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Courchevel : Déplacements de Qualité",
+      "en": "Geneva Private Transfer Courchevel: Quality Rides",
+      "de": "Privattransfer Genf Courchevel: Qualitativ hochwertige Fahrten"
+    },
+    "contentFiles": {
+      "fr": "destinations/courchevel.mdx",
+      "en": "destinations/courchevel.en.mdx",
+      "de": "destinations/courchevel.de.mdx"
+    }
+  },
+  {
+    "slug": "crans-montana",
+    "img": "/destinations_img/crans-montana.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Crans-Montana : Service de Transport de Qualité",
+        "description": "Crans-Montana : Élégance alpine en transfert privé. Optez pour nos services de transport et découvrez ce joyau des montagnes suisses avec style."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Crans-Montana: Reliable 7-Seater Transport Service",
+        "description": "Crans-Montana: Alpine elegance by private transfer. Choose our transport services and discover this Swiss mountain gem in style."
+      },
+      "de": {
+        "title": "Privattransfer Genf Crans-Montana: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Crans-Montana: Alpine Eleganz per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Schweizer Bergjuwel mit Stil."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Crans-Montana",
+      "en": "Geneva to Crans-Montana",
+      "de": "Genf nach Crans-Montana"
+    },
+    "description": {
+      "fr": "Crans-Montana : Élégance alpine en transfert privé. Optez pour nos services de transport et découvrez ce joyau des montagnes suisses avec style.",
+      "en": "Crans-Montana: Alpine elegance by private transfer. Choose our transport services and discover this Swiss mountain gem in style.",
+      "de": "Crans-Montana: Alpine Eleganz per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Schweizer Bergjuwel mit Stil."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Crans-Montana : Transport de Confort",
+      "en": "Geneva Private Transfer Crans-Montana: Comfortable Transport",
+      "de": "Privattransfer Genf Crans-Montana: Komfortabler Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/crans-montana.mdx",
+      "en": "destinations/crans-montana.en.mdx",
+      "de": "destinations/crans-montana.de.mdx"
+    }
+  },
+  {
+    "slug": "crozet",
+    "img": "/destinations_img/crozet.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Crozet : Service de Transport de Qualité",
+        "description": "Crozet : Authenticité champêtre en taxi. Voyagez avec aisance vers ce coin de tranquillité et découvrez son charme rural."
+      },
+      "en": {
+        "title": "Geneva Taxi Crozet: Reliable 7-Seater Transport Service",
+        "description": "Crozet: Rural authenticity by taxi. Travel easily to this peaceful spot and discover its rustic charm."
+      },
+      "de": {
+        "title": "Taxi Genf Crozet: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Crozet: Ländliche Authentizität per Taxi. Reisen Sie bequem zu diesem ruhigen Ort und entdecken Sie seinen rustikalen Charme."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Crozet",
+      "en": "Geneva to Crozet",
+      "de": "Genf nach Crozet"
+    },
+    "description": {
+      "fr": "Crozet : Authenticité champêtre en taxi. Voyagez avec aisance vers ce coin de tranquillité et découvrez son charme rural.",
+      "en": "Crozet: Rural authenticity by taxi. Travel easily to this peaceful spot and discover its rustic charm.",
+      "de": "Crozet: Ländliche Authentizität per Taxi. Reisen Sie bequem zu diesem ruhigen Ort und entdecken Sie seinen rustikalen Charme."
+    },
+    "titles": {
+      "fr": "Taxi Genève Crozet : Voyage sans Soucis",
+      "en": "Geneva Taxi Crozet: Worry-Free Travel",
+      "de": "Taxi Genf Crozet: Sorglose Reise"
+    },
+    "contentFiles": {
+      "fr": "destinations/crozet.mdx",
+      "en": "destinations/crozet.en.mdx",
+      "de": "destinations/crozet.de.mdx"
+    }
+  },
+  {
+    "slug": "dardagny",
+    "img": "/destinations_img/dardagny.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Dardagny : Service de Transport de Qualité",
+        "description": "Dardagny : Charme villageois aux vignobles dorés. Voyagez avec style en taxi vers cette destination viticole d'exception."
+      },
+      "en": {
+        "title": "Geneva Taxi Dardagny: Reliable 7-Seater Transport Service",
+        "description": "Dardagny: Village charm among golden vineyards. Travel in style by taxi to this exceptional wine destination."
+      },
+      "de": {
+        "title": "Taxi Genf Dardagny: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Dardagny: Dorfcharme zwischen goldenen Weinbergen. Reisen Sie stilvoll mit dem Taxi zu diesem außergewöhnlichen Weinort."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Dardagny",
+      "en": "Geneva to Dardagny",
+      "de": "Genf nach Dardagny"
+    },
+    "description": {
+      "fr": "Dardagny : Charme villageois aux vignobles dorés. Voyagez avec style en taxi vers cette destination viticole d'exception.",
+      "en": "Dardagny: Village charm among golden vineyards. Travel in style by taxi to this exceptional wine destination.",
+      "de": "Dardagny: Dorfcharme zwischen goldenen Weinbergen. Reisen Sie stilvoll mit dem Taxi zu diesem außergewöhnlichen Weinort."
+    },
+    "titles": {
+      "fr": "Taxi Genève Dardagny : Transferts Faciles",
+      "en": "Geneva Taxi Dardagny: Easy Transfers",
+      "de": "Taxi Genf Dardagny: Einfache Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/dardagny.mdx",
+      "en": "destinations/dardagny.en.mdx",
+      "de": "destinations/dardagny.de.mdx"
+    }
+  },
+  {
+    "slug": "diablerets",
+    "img": "/destinations_img/diablerets.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Diablerets : Service de Transport de Qualité",
+        "description": "Les Diablerets : Station de montagne réputée pour ses paysages grandioses. Partez à l'aventure en transfert privé vers ce domaine alpin incontournable."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Diablerets: Reliable 7-Seater Transport Service",
+        "description": "Les Diablerets: Famous mountain resort with stunning scenery. Set out for adventure by private transfer to this must-see alpine destination."
+      },
+      "de": {
+        "title": "Privattransfer Genf Diablerets: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Les Diablerets: Bekannter Bergort mit großartiger Landschaft. Starten Sie Ihr Abenteuer per Privattransfer zu diesem alpinen Highlight."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Les Diablerets",
+      "en": "Geneva to Les Diablerets",
+      "de": "Genf nach Les Diablerets"
+    },
+    "description": {
+      "fr": "Les Diablerets : Station de montagne réputée pour ses paysages grandioses. Partez à l'aventure en transfert privé vers ce domaine alpin incontournable.",
+      "en": "Les Diablerets: Famous mountain resort with stunning scenery. Set out for adventure by private transfer to this must-see alpine destination.",
+      "de": "Les Diablerets: Bekannter Bergort mit großartiger Landschaft. Starten Sie Ihr Abenteuer per Privattransfer zu diesem alpinen Highlight."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Diablerets : Transferts Montagne",
+      "en": "Geneva Private Transfer Diablerets: Mountain Transfers",
+      "de": "Privattransfer Genf Diablerets: Bergtransfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/diablerets.mdx",
+      "en": "destinations/diablerets.en.mdx",
+      "de": "destinations/diablerets.de.mdx"
+    }
+  },
+  {
+    "slug": "lausanne",
+    "img": "/destinations_img/lausanne.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Lausanne : Service de Transport de Qualité",
+        "description": "Lausanne : Ville dynamique au bord du Léman. Profitez d’un transfert confortable pour explorer ses quartiers animés et ses musées."
+      },
+      "en": {
+        "title": "Geneva Taxi Lausanne: Reliable 7-Seater Transport Service",
+        "description": "Lausanne: Lively city on Lake Geneva. Enjoy a comfortable transfer to explore its vibrant districts and museums."
+      },
+      "de": {
+        "title": "Taxi Genf Lausanne: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Lausanne: Lebendige Stadt am Genfersee. Genießen Sie einen komfortablen Transfer und erkunden Sie die pulsierenden Viertel und Museen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Lausanne",
+      "en": "Geneva to Lausanne",
+      "de": "Genf nach Lausanne"
+    },
+    "description": {
+      "fr": "Lausanne : Ville dynamique au bord du Léman. Profitez d’un transfert confortable pour explorer ses quartiers animés et ses musées.",
+      "en": "Lausanne: Lively city on Lake Geneva. Enjoy a comfortable transfer to explore its vibrant districts and museums.",
+      "de": "Lausanne: Lebendige Stadt am Genfersee. Genießen Sie einen komfortablen Transfer und erkunden Sie die pulsierenden Viertel und Museen."
+    },
+    "titles": {
+      "fr": "Taxi Genève Lausanne : Transport de Confiance",
+      "en": "Geneva Taxi Lausanne: Trusted Transport",
+      "de": "Taxi Genf Lausanne: Zuverlässiger Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/lausanne.mdx",
+      "en": "destinations/lausanne.en.mdx",
+      "de": "destinations/lausanne.de.mdx"
+    }
+  },
+  {
+    "slug": "megeve",
+    "img": "/destinations_img/megeve.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Megève : Service de Transport de Qualité",
+        "description": "Megève : Station de ski chic et authentique. Voyagez en transfert privé pour rejoindre ce village alpin réputé pour son élégance."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Megève: Reliable 7-Seater Transport Service",
+        "description": "Megève: A chic and authentic ski resort. Travel by private transfer to this alpine village known for its elegance."
+      },
+      "de": {
+        "title": "Privattransfer Genf Megève: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Megève: Schicker und authentischer Skiort. Reisen Sie mit dem Privattransfer in dieses für seine Eleganz bekannte Alpendorf."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Megève",
+      "en": "Geneva to Megève",
+      "de": "Genf nach Megève"
+    },
+    "description": {
+      "fr": "Megève : Station de ski chic et authentique. Voyagez en transfert privé pour rejoindre ce village alpin réputé pour son élégance.",
+      "en": "Megève: A chic and authentic ski resort. Travel by private transfer to this alpine village known for its elegance.",
+      "de": "Megève: Schicker und authentischer Skiort. Reisen Sie mit dem Privattransfer in dieses für seine Eleganz bekannte Alpendorf."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Megève : Transferts Haut de Gamme",
+      "en": "Geneva Private Transfer Megève: Premium Transfers",
+      "de": "Privattransfer Genf Megève: Hochwertige Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/megeve.mdx",
+      "en": "destinations/megeve.en.mdx",
+      "de": "destinations/megeve.de.mdx"
+    }
+  },
+  {
+    "slug": "morzine",
+    "img": "/destinations_img/morzine.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Morzine : Service de Transport de Qualité",
+        "description": "Morzine : Station des Portes du Soleil, idéale pour le ski et la randonnée. Rejoignez ce village dynamique en toute sérénité."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Morzine: Reliable 7-Seater Transport Service",
+        "description": "Morzine: Resort in the Portes du Soleil, ideal for skiing and hiking. Reach this lively village with peace of mind."
+      },
+      "de": {
+        "title": "Privattransfer Genf Morzine: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Morzine: Ort in den Portes du Soleil, ideal zum Skifahren und Wandern. Erreichen Sie dieses lebhafte Dorf ganz entspannt."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Morzine",
+      "en": "Geneva to Morzine",
+      "de": "Genf nach Morzine"
+    },
+    "description": {
+      "fr": "Morzine : Station des Portes du Soleil, idéale pour le ski et la randonnée. Rejoignez ce village dynamique en toute sérénité.",
+      "en": "Morzine: Resort in the Portes du Soleil, ideal for skiing and hiking. Reach this lively village with peace of mind.",
+      "de": "Morzine: Ort in den Portes du Soleil, ideal zum Skifahren und Wandern. Erreichen Sie dieses lebhafte Dorf ganz entspannt."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Morzine : Transferts Montagne",
+      "en": "Geneva Private Transfer Morzine: Mountain Transfers",
+      "de": "Privattransfer Genf Morzine: Bergtransfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/morzine.mdx",
+      "en": "destinations/morzine.en.mdx",
+      "de": "destinations/morzine.de.mdx"
+    }
+  },
+  {
+    "slug": "nyon",
+    "img": "/destinations_img/nyon.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Nyon : Service de Transport de Qualité",
+        "description": "Nyon : Ville historique sur le Léman, célèbre pour son château et ses festivals. Voyagez confortablement vers cette destination culturelle."
+      },
+      "en": {
+        "title": "Geneva Taxi Nyon: Reliable 7-Seater Transport Service",
+        "description": "Nyon: Historic town on Lake Geneva, famous for its castle and festivals. Travel comfortably to this cultural destination."
+      },
+      "de": {
+        "title": "Taxi Genf Nyon: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Nyon: Historische Stadt am Genfersee, berühmt für ihr Schloss und ihre Festivals. Reisen Sie bequem zu diesem kulturellen Ziel."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Nyon",
+      "en": "Geneva to Nyon",
+      "de": "Genf nach Nyon"
+    },
+    "description": {
+      "fr": "Nyon : Ville historique sur le Léman, célèbre pour son château et ses festivals. Voyagez confortablement vers cette destination culturelle.",
+      "en": "Nyon: Historic town on Lake Geneva, famous for its castle and festivals. Travel comfortably to this cultural destination.",
+      "de": "Nyon: Historische Stadt am Genfersee, berühmt für ihr Schloss und ihre Festivals. Reisen Sie bequem zu diesem kulturellen Ziel."
+    },
+    "titles": {
+      "fr": "Taxi Genève Nyon : Transferts Pratiques",
+      "en": "Geneva Taxi Nyon: Convenient Transfers",
+      "de": "Taxi Genf Nyon: Praktische Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/nyon.mdx",
+      "en": "destinations/nyon.en.mdx",
+      "de": "destinations/nyon.de.mdx"
+    }
+  },
+  {
+    "slug": "evian-les-bains",
+    "img": "/destinations_img/evian-les-bains.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Evian-les-Bains : Service de Transport",
+        "description": "Evian-les-Bains : Découvrez cette charmante station thermale française au bord du lac Léman, ses sources d'eau minérale, son casino et ses vues magnifiques. Explorez Evian-les-Bains en taxi."
+      },
+      "en": {
+        "title": "Geneva Taxi Evian-les-Bains: Reliable 7-Seater Transport Service",
+        "description": "Evian-les-Bains: Discover this charming French spa town on Lake Geneva, its mineral springs, casino, and beautiful views. Explore Evian-les-Bains by taxi."
+      },
+      "de": {
+        "title": "Taxi Genf Evian-les-Bains: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Evian-les-Bains: Entdecken Sie diese charmante französische Kurstadt am Genfersee, ihre Mineralquellen, das Casino und herrliche Aussichten. Erkunden Sie Evian-les-Bains mit dem Taxi."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Evian-les-Bains",
+      "en": "Geneva to Evian-les-Bains",
+      "de": "Genf nach Evian-les-Bains"
+    },
+    "description": {
+      "fr": "Evian-les-Bains : Découvrez cette charmante station thermale française au bord du lac Léman, ses sources d'eau minérale, son casino et ses vues magnifiques. Explorez Evian-les-Bains en taxi.",
+      "en": "Evian-les-Bains: Discover this charming French spa town on Lake Geneva, its mineral springs, casino, and beautiful views. Explore Evian-les-Bains by taxi.",
+      "de": "Evian-les-Bains: Entdecken Sie diese charmante französische Kurstadt am Genfersee, ihre Mineralquellen, das Casino und herrliche Aussichten. Erkunden Sie Evian-les-Bains mit dem Taxi."
+    },
+    "titles": {
+      "fr": "Taxi Genève Evian-les-Bains : Transferts Sans Souci",
+      "en": "Geneva Taxi Evian-les-Bains: Worry-Free Transfers",
+      "de": "Taxi Genf Evian-les-Bains: Sorglose Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/evian-les-bains.mdx",
+      "en": "destinations/evian-les-bains.en.mdx",
+      "de": "destinations/evian-les-bains.de.mdx"
+    }
+  },
+  {
+    "slug": "farges",
+    "img": "/destinations_img/farges.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Farges : Service de Transport de Qualité",
+        "description": "Farges : Tranquillité champêtre à portée de taxi. Explorez cette retraite paisible grâce à nos services de transport."
+      },
+      "en": {
+        "title": "Geneva Taxi Farges: Reliable 7-Seater Transport Service",
+        "description": "Farges: Countryside tranquility just a taxi ride away. Explore this peaceful retreat with our transport services."
+      },
+      "de": {
+        "title": "Taxi Genf Farges: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Farges: Ländliche Ruhe nur eine Taxifahrt entfernt. Entdecken Sie diesen friedlichen Rückzugsort mit unserem Transportservice."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Farges",
+      "en": "Geneva to Farges",
+      "de": "Genf nach Farges"
+    },
+    "description": {
+      "fr": "Farges : Tranquillité champêtre à portée de taxi. Explorez cette retraite paisible grâce à nos services de transport.",
+      "en": "Farges: Countryside tranquility just a taxi ride away. Explore this peaceful retreat with our transport services.",
+      "de": "Farges: Ländliche Ruhe nur eine Taxifahrt entfernt. Entdecken Sie diesen friedlichen Rückzugsort mit unserem Transportservice."
+    },
+    "titles": {
+      "fr": "Taxi Genève Farges : Déplacez-vous en Toute Simplicité",
+      "en": "Geneva Taxi Farges: Simple & Easy Travel",
+      "de": "Taxi Genf Farges: Einfache Anreise"
+    },
+    "contentFiles": {
+      "fr": "destinations/farges.mdx",
+      "en": "destinations/farges.en.mdx",
+      "de": "destinations/farges.de.mdx"
+    }
+  },
+  {
+    "slug": "flaine",
+    "img": "/destinations_img/flaine.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Flaine : Service de Transport de Qualité",
+        "description": "Flaine : L'élégance au sommet des Alpes. Nos transfert privés vous conduisent vers ce joyau alpin où luxe et nature se rejoignent."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Flaine: Reliable 7-Seater Transport Service",
+        "description": "Flaine: Elegance at the summit of the Alps. Our private transfers take you to this alpine gem where luxury meets nature."
+      },
+      "de": {
+        "title": "Privattransfer Genf Flaine: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Flaine: Eleganz auf dem Gipfel der Alpen. Unsere Privattransfers bringen Sie zu diesem alpinen Juwel, wo Luxus und Natur aufeinandertreffen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Flaine",
+      "en": "Geneva to Flaine",
+      "de": "Genf nach Flaine"
+    },
+    "description": {
+      "fr": "Flaine : L'élégance au sommet des Alpes. Nos transfert privés vous conduisent vers ce joyau alpin où luxe et nature se rejoignent.",
+      "en": "Flaine: Elegance at the summit of the Alps. Our private transfers take you to this alpine gem where luxury meets nature.",
+      "de": "Flaine: Eleganz auf dem Gipfel der Alpen. Unsere Privattransfers bringen Sie zu diesem alpinen Juwel, wo Luxus und Natur aufeinandertreffen."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Flaine : Transport Efficace",
+      "en": "Geneva Private Transfer Flaine: Efficient Transport",
+      "de": "Privattransfer Genf Flaine: Effizienter Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/flaine.mdx",
+      "en": "destinations/flaine.en.mdx",
+      "de": "destinations/flaine.de.mdx"
+    }
+  },
+  {
+    "slug": "grenoble",
+    "img": "/destinations_img/grenoble.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Grenoble : Service de Transport de Qualité",
+        "description": "Grenoble : Explorez cette ville française entourée par les Alpes, son patrimoine historique, sa cuisine savoureuse et ses montagnes majestueuses. Découvrez Grenoble en taxi."
+      },
+      "en": {
+        "title": "Geneva Taxi Grenoble: Reliable 7-Seater Transport Service",
+        "description": "Grenoble: Explore this French city surrounded by the Alps, its historical heritage, delicious cuisine, and majestic mountains. Discover Grenoble by taxi."
+      },
+      "de": {
+        "title": "Taxi Genf Grenoble: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Grenoble: Entdecken Sie diese von den Alpen umgebene französische Stadt, ihr historisches Erbe, köstliche Küche und majestätische Berge. Erkunden Sie Grenoble mit dem Taxi."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Grenoble",
+      "en": "Geneva to Grenoble",
+      "de": "Genf nach Grenoble"
+    },
+    "description": {
+      "fr": "Grenoble : Explorez cette ville française entourée par les Alpes, son patrimoine historique, sa cuisine savoureuse et ses montagnes majestueuses. Découvrez Grenoble en taxi.",
+      "en": "Grenoble: Explore this French city surrounded by the Alps, its historical heritage, delicious cuisine, and majestic mountains. Discover Grenoble by taxi.",
+      "de": "Grenoble: Entdecken Sie diese von den Alpen umgebene französische Stadt, ihr historisches Erbe, köstliche Küche und majestätische Berge. Erkunden Sie Grenoble mit dem Taxi."
+    },
+    "titles": {
+      "fr": "Taxi Genève Grenoble : Votre Partenaire de Voyage",
+      "en": "Geneva Taxi Grenoble: Your Travel Partner",
+      "de": "Taxi Genf Grenoble: Ihr Reisepartner"
+    },
+    "contentFiles": {
+      "fr": "destinations/grenoble.mdx",
+      "en": "destinations/grenoble.en.mdx",
+      "de": "destinations/grenoble.de.mdx"
+    }
+  },
+  {
+    "slug": "gstaad",
+    "img": "/destinations_img/gstaad.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Gstaad : Service de Transport de Qualité",
+        "description": "Gstaad : Votre passerelle vers une expérience alpine exceptionnelle, où luxe, nature et découverte convergent."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Gstaad: Reliable 7-Seater Transport Service",
+        "description": "Gstaad: Your gateway to an exceptional alpine experience, where luxury, nature and discovery converge."
+      },
+      "de": {
+        "title": "Privattransfer Genf Gstaad: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Gstaad: Ihr Tor zu einem außergewöhnlichen alpinen Erlebnis, wo Luxus, Natur und Entdeckung aufeinandertreffen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Gstaad",
+      "en": "Geneva to Gstaad",
+      "de": "Genf nach Gstaad"
+    },
+    "description": {
+      "fr": "Gstaad : Votre passerelle vers une expérience alpine exceptionnelle, où luxe, nature et découverte convergent.",
+      "en": "Gstaad: Your gateway to an exceptional alpine experience, where luxury, nature and discovery converge.",
+      "de": "Gstaad: Ihr Tor zu einem außergewöhnlichen alpinen Erlebnis, wo Luxus, Natur und Entdeckung aufeinandertreffen."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Gstaad : Service de Transfert Privé de Qualité",
+      "en": "Geneva Private Transfer Gstaad: Quality Private Transfer Service",
+      "de": "Privattransfer Genf Gstaad: Qualitativer Privattransferservice"
+    },
+    "contentFiles": {
+      "fr": "destinations/gstaad.mdx",
+      "en": "destinations/gstaad.en.mdx",
+      "de": "destinations/gstaad.de.mdx"
+    }
+  },
+  {
+    "slug": "interlaken",
+    "img": "/destinations_img/interlaken.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Interlaken : Service de Transport de Qualité",
+        "description": "Interlaken : Explorez cette ville suisse entourée de montagnes, ses activités de plein air, ses lacs cristallins et ses vues à couper le souffle. Découvrez Interlaken en taxi."
+      },
+      "en": {
+        "title": "Geneva Taxi Interlaken: Reliable 7-Seater Transport Service",
+        "description": "Interlaken: Explore this Swiss city surrounded by mountains, its outdoor activities, crystal-clear lakes, and breathtaking views. Discover Interlaken by taxi."
+      },
+      "de": {
+        "title": "Taxi Genf Interlaken: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Interlaken: Erkunden Sie diese von Bergen umgebene Schweizer Stadt, ihre Outdoor-Aktivitäten, kristallklare Seen und atemberaubende Ausblicke. Entdecken Sie Interlaken mit dem Taxi."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Interlaken",
+      "en": "Geneva to Interlaken",
+      "de": "Genf nach Interlaken"
+    },
+    "description": {
+      "fr": "Interlaken : Explorez cette ville suisse entourée de montagnes, ses activités de plein air, ses lacs cristallins et ses vues à couper le souffle. Découvrez Interlaken en taxi.",
+      "en": "Interlaken: Explore this Swiss city surrounded by mountains, its outdoor activities, crystal-clear lakes, and breathtaking views. Discover Interlaken by taxi.",
+      "de": "Interlaken: Erkunden Sie diese von Bergen umgebene Schweizer Stadt, ihre Outdoor-Aktivitäten, kristallklare Seen und atemberaubende Ausblicke. Entdecken Sie Interlaken mit dem Taxi."
+    },
+    "titles": {
+      "fr": "Taxi Genève Interlaken : Transferts de Confiance",
+      "en": "Geneva Taxi Interlaken: Trusted Transfers",
+      "de": "Taxi Genf Interlaken: Vertrauensvolle Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/interlaken.mdx",
+      "en": "destinations/interlaken.en.mdx",
+      "de": "destinations/interlaken.de.mdx"
+    }
+  },
+  {
+    "slug": "la-plagne",
+    "img": "/destinations_img/la-plagne.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève La Plagne : Service de Transport de Qualité",
+        "description": "La Plagne : Paradis montagnard à portée de transfert privé. Découvrez cette destination emblématique avec nos services de transport."
+      },
+      "en": {
+        "title": "Geneva Private Transfer La Plagne: Reliable 7-Seater Transport Service",
+        "description": "La Plagne: A mountain paradise just a private transfer ride away. Discover this iconic destination with our transport services."
+      },
+      "de": {
+        "title": "Privattransfer Genf La Plagne: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "La Plagne: Ein Bergparadies, nur eine Privattransferfahrt entfernt. Entdecken Sie dieses ikonische Reiseziel mit unserem Transportservice."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à La Plagne",
+      "en": "Geneva to La Plagne",
+      "de": "Genf nach La Plagne"
+    },
+    "description": {
+      "fr": "La Plagne : Paradis montagnard à portée de transfert privé. Découvrez cette destination emblématique avec nos services de transport.",
+      "en": "La Plagne: A mountain paradise just a private transfer ride away. Discover this iconic destination with our transport services.",
+      "de": "La Plagne: Ein Bergparadies, nur eine Privattransferfahrt entfernt. Entdecken Sie dieses ikonische Reiseziel mit unserem Transportservice."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève La Plagne : Voyage en Toute Sécurité",
+      "en": "Geneva Private Transfer La Plagne: Safe Journey",
+      "de": "Privattransfer Genf La Plagne: Sichere Reise"
+    },
+    "contentFiles": {
+      "fr": "destinations/la-plagne.mdx",
+      "en": "destinations/la-plagne.en.mdx",
+      "de": "destinations/la-plagne.de.mdx"
+    }
+  },
+  {
+    "slug": "la-plaine",
+    "img": "/destinations_img/la-plaine.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève La Plaine : Service de Transport de Qualité",
+        "description": "La Plaine : Sérénité campagnarde accessible en taxi. Explorez ce havre de paix rural grâce à nos services de transport."
+      },
+      "en": {
+        "title": "Geneva Taxi La Plaine: Reliable 7-Seater Transport Service",
+        "description": "La Plaine: Countryside serenity accessible by taxi. Explore this rural haven with our reliable transport services."
+      },
+      "de": {
+        "title": "Taxi Genf La Plaine: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "La Plaine: Ländliche Gelassenheit mit dem Taxi erreichbar. Entdecken Sie dieses ländliche Refugium mit unserem zuverlässigen Transportservice."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à La Plaine",
+      "en": "Geneva to La Plaine",
+      "de": "Genf nach La Plaine"
+    },
+    "description": {
+      "fr": "La Plaine : Sérénité campagnarde accessible en taxi. Explorez ce havre de paix rural grâce à nos services de transport.",
+      "en": "La Plaine: Countryside serenity accessible by taxi. Explore this rural haven with our reliable transport services.",
+      "de": "La Plaine: Ländliche Gelassenheit mit dem Taxi erreichbar. Entdecken Sie dieses ländliche Refugium mit unserem zuverlässigen Transportservice."
+    },
+    "titles": {
+      "fr": "Taxi Genève La Plaine : Transferts de Confiance",
+      "en": "Geneva Taxi La Plaine: Trusted Transfers",
+      "de": "Taxi Genf La Plaine: Vertrauensvolle Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/la-plaine.mdx",
+      "en": "destinations/la-plaine.en.mdx",
+      "de": "destinations/la-plaine.de.mdx"
+    }
+  },
+  {
+    "slug": "les-arcs",
+    "img": "/destinations_img/les-arcs.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Les Arcs : Service de Transport de Qualité",
+        "description": "Les Arcs : Évasion alpine d'exception. Nos transfert privés vous guident vers cette destination montagneuse où aventure et confort se rencontrent."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Les Arcs: Reliable 7-Seater Transport Service",
+        "description": "Les Arcs: Exceptional alpine getaway. Our private transfers guide you to this mountain destination where adventure meets comfort."
+      },
+      "de": {
+        "title": "Privattransfer Genf Les Arcs: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Les Arcs: Außergewöhnlicher alpiner Rückzugsort. Unsere Privattransfers bringen Sie zu diesem Bergziel, wo Abenteuer auf Komfort trifft."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Les Arcs",
+      "en": "Geneva to Les Arcs",
+      "de": "Genf nach Les Arcs"
+    },
+    "description": {
+      "fr": "Les Arcs : Évasion alpine d'exception. Nos transfert privés vous guident vers cette destination montagneuse où aventure et confort se rencontrent.",
+      "en": "Les Arcs: Exceptional alpine getaway. Our private transfers guide you to this mountain destination where adventure meets comfort.",
+      "de": "Les Arcs: Außergewöhnlicher alpiner Rückzugsort. Unsere Privattransfers bringen Sie zu diesem Bergziel, wo Abenteuer auf Komfort trifft."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Les Arcs : Déplacements Sans Souci",
+      "en": "Geneva Private Transfer Les Arcs: Worry-Free Travel",
+      "de": "Privattransfer Genf Les Arcs: Sorgloses Reisen"
+    },
+    "contentFiles": {
+      "fr": "destinations/les-arcs.mdx",
+      "en": "destinations/les-arcs.en.mdx",
+      "de": "destinations/les-arcs.de.mdx"
+    }
+  },
+  {
+    "slug": "les-deux-alpes",
+    "img": "/destinations_img/les-deux-alpes.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Les Deux Alpes : Service de Transport de Qualité",
+        "description": "Les Deux Alpes : Paradis alpin à découvrir en transfert privé. Explorez cette destination unique où ski, détente et exploration se conjuguent."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Les Deux Alpes: Reliable 7-Seater Transport Service",
+        "description": "Les Deux Alpes: Alpine paradise by private transfer. Explore this unique destination where skiing, relaxation, and adventure come together."
+      },
+      "de": {
+        "title": "Privattransfer Genf Les Deux Alpes: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Les Deux Alpes: Alpines Paradies mit dem Privattransfer. Entdecken Sie dieses einzigartige Reiseziel, wo Skifahren, Entspannung und Abenteuer zusammenkommen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Les Deux Alpes",
+      "en": "Geneva to Les Deux Alpes",
+      "de": "Genf nach Les Deux Alpes"
+    },
+    "description": {
+      "fr": "Les Deux Alpes : Paradis alpin à découvrir en transfert privé. Explorez cette destination unique où ski, détente et exploration se conjuguent.",
+      "en": "Les Deux Alpes: Alpine paradise by private transfer. Explore this unique destination where skiing, relaxation, and adventure come together.",
+      "de": "Les Deux Alpes: Alpines Paradies mit dem Privattransfer. Entdecken Sie dieses einzigartige Reiseziel, wo Skifahren, Entspannung und Abenteuer zusammenkommen."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Les Deux Alpes : Transport de Qualité",
+      "en": "Geneva Private Transfer Les Deux Alpes: Quality Transport",
+      "de": "Privattransfer Genf Les Deux Alpes: Qualitativer Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/les-deux-alpes.mdx",
+      "en": "destinations/les-deux-alpes.en.mdx",
+      "de": "destinations/les-deux-alpes.de.mdx"
+    }
+  },
+  {
+    "slug": "les-gets",
+    "img": "/destinations_img/les-gets.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Les Gets : Service de Transport de Qualité",
+        "description": "Les Gets : Charme alpin à votre portée en transfert privé. Découvrez cette perle des montagnes avec nos services de transport."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Les Gets: Reliable 7-Seater Transport Service",
+        "description": "Les Gets: Alpine charm within your reach by private transfer. Discover this mountain gem with our transport services."
+      },
+      "de": {
+        "title": "Privattransfer Genf Les Gets: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Les Gets: Alpiner Charme mit dem Privattransfer erreichbar. Entdecken Sie dieses Bergjuwel mit unserem Transportservice."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Les Gets",
+      "en": "Geneva to Les Gets",
+      "de": "Genf nach Les Gets"
+    },
+    "description": {
+      "fr": "Les Gets : Charme alpin à votre portée en transfert privé. Découvrez cette perle des montagnes avec nos services de transport.",
+      "en": "Les Gets: Alpine charm within your reach by private transfer. Discover this mountain gem with our transport services.",
+      "de": "Les Gets: Alpiner Charme mit dem Privattransfer erreichbar. Entdecken Sie dieses Bergjuwel mit unserem Transportservice."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Les Gets : Voyage Confortable",
+      "en": "Geneva Private Transfer Les Gets: Comfortable Ride",
+      "de": "Privattransfer Genf Les Gets: Komfortable Fahrt"
+    },
+    "contentFiles": {
+      "fr": "destinations/les-gets.mdx",
+      "en": "destinations/les-gets.en.mdx",
+      "de": "destinations/les-gets.de.mdx"
+    }
+  },
+  {
+    "slug": "leysin",
+    "img": "/destinations_img/leysin.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Leysin : Service de Transport de Qualité",
+        "description": "Leysin : Évasion alpine tout confort. Optez pour nos transfert privés et explorez ce bijou des montagnes suisses en toute tranquillité."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Leysin: Reliable 7-Seater Transport Service",
+        "description": "Leysin: Alpine getaway in total comfort. Choose our private transfers and explore this Swiss mountain gem with peace of mind."
+      },
+      "de": {
+        "title": "Privattransfer Genf Leysin: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Leysin: Alpiner Rückzugsort mit höchstem Komfort. Wählen Sie unser Privattransfer und erkunden Sie dieses Schweizer Bergjuwel in aller Ruhe."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Leysin",
+      "en": "Geneva to Leysin",
+      "de": "Genf nach Leysin"
+    },
+    "description": {
+      "fr": "Leysin : Évasion alpine tout confort. Optez pour nos transfert privés et explorez ce bijou des montagnes suisses en toute tranquillité.",
+      "en": "Leysin: Alpine getaway in total comfort. Choose our private transfers and explore this Swiss mountain gem with peace of mind.",
+      "de": "Leysin: Alpiner Rückzugsort mit höchstem Komfort. Wählen Sie unser Privattransfer und erkunden Sie dieses Schweizer Bergjuwel in aller Ruhe."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Leysin : Transferts Agréables",
+      "en": "Geneva Private Transfer Leysin: Pleasant Transfers",
+      "de": "Privattransfer Genf Leysin: Angenehme Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/leysin.mdx",
+      "en": "destinations/leysin.en.mdx",
+      "de": "destinations/leysin.de.mdx"
+    }
+  },
+  {
+    "slug": "lyon",
+    "img": "/destinations_img/lyon.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Lyon : Service de Transport de Qualité",
+        "description": "Lyon : Explorez cette ville française historique, sa cuisine renommée, ses traboules, ses musées et sa culture. Découvrez Lyon en taxi."
+      },
+      "en": {
+        "title": "Geneva Taxi Lyon: Reliable 7-Seater Transport Service",
+        "description": "Lyon: Explore this historic French city, its renowned cuisine, secret passageways, museums, and culture. Discover Lyon by taxi."
+      },
+      "de": {
+        "title": "Taxi Genf Lyon: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Lyon: Entdecken Sie diese historische französische Stadt, ihre berühmte Küche, versteckten Gassen, Museen und ihre Kultur. Erkunden Sie Lyon mit dem Taxi."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Lyon",
+      "en": "Geneva to Lyon",
+      "de": "Genf nach Lyon"
+    },
+    "description": {
+      "fr": "Lyon : Explorez cette ville française historique, sa cuisine renommée, ses traboules, ses musées et sa culture. Découvrez Lyon en taxi.",
+      "en": "Lyon: Explore this historic French city, its renowned cuisine, secret passageways, museums, and culture. Discover Lyon by taxi.",
+      "de": "Lyon: Entdecken Sie diese historische französische Stadt, ihre berühmte Küche, versteckten Gassen, Museen und ihre Kultur. Erkunden Sie Lyon mit dem Taxi."
+    },
+    "titles": {
+      "fr": "Taxi Genève Lyon : Transport Efficace",
+      "en": "Geneva Taxi Lyon: Efficient Transport",
+      "de": "Taxi Genf Lyon: Effizienter Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/lyon.mdx",
+      "en": "destinations/lyon.en.mdx",
+      "de": "destinations/lyon.de.mdx"
+    }
+  },
+  {
+    "slug": "martigny",
+    "img": "/destinations_img/martigny.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Martigny : Service de Transport de Qualité",
+        "description": "Martigny : Explorez cette ville suisse au pied des Alpes, son riche patrimoine culturel, ses musées, ses marchés et sa cuisine. Découvrez Martigny en taxi."
+      },
+      "en": {
+        "title": "Geneva Taxi Martigny: Reliable 7-Seater Transport Service",
+        "description": "Martigny: Explore this Swiss town at the foot of the Alps, its rich cultural heritage, museums, markets, and cuisine. Discover Martigny by taxi."
+      },
+      "de": {
+        "title": "Taxi Genf Martigny: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Martigny: Erkunden Sie diese Schweizer Stadt am Fuße der Alpen, ihr reiches kulturelles Erbe, Museen, Märkte und ihre Küche. Entdecken Sie Martigny mit dem Taxi."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Martigny",
+      "en": "Geneva to Martigny",
+      "de": "Genf nach Martigny"
+    },
+    "description": {
+      "fr": "Martigny : Explorez cette ville suisse au pied des Alpes, son riche patrimoine culturel, ses musées, ses marchés et sa cuisine. Découvrez Martigny en taxi.",
+      "en": "Martigny: Explore this Swiss town at the foot of the Alps, its rich cultural heritage, museums, markets, and cuisine. Discover Martigny by taxi.",
+      "de": "Martigny: Erkunden Sie diese Schweizer Stadt am Fuße der Alpen, ihr reiches kulturelles Erbe, Museen, Märkte und ihre Küche. Entdecken Sie Martigny mit dem Taxi."
+    },
+    "titles": {
+      "fr": "Taxi Genève Martigny : Transferts Agréables",
+      "en": "Geneva Taxi Martigny: Pleasant Transfers",
+      "de": "Taxi Genf Martigny: Angenehme Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/martigny.mdx",
+      "en": "destinations/martigny.en.mdx",
+      "de": "destinations/martigny.de.mdx"
+    }
+  },
+  {
+    "slug": "meribel",
+    "img": "/destinations_img/meribel.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Méribel : Service de Transport de Qualité",
+        "description": "Méribel : Raffinement montagnard en transfert privé. Voyagez vers cette destination prestigieuse et vivez une expérience alpine inoubliable."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Méribel: Reliable 7-Seater Transport Service",
+        "description": "Méribel: Mountain refinement by private transfer. Travel to this prestigious destination and enjoy an unforgettable alpine experience."
+      },
+      "de": {
+        "title": "Privattransfer Genf Méribel: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Méribel: Bergliche Raffinesse per Privattransfer. Reisen Sie zu diesem prestigeträchtigen Ziel und genießen Sie ein unvergessliches Alperlebnis."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Meribel",
+      "en": "Geneva to Meribel",
+      "de": "Genf nach Meribel"
+    },
+    "description": {
+      "fr": "Méribel : Raffinement montagnard en transfert privé. Voyagez vers cette destination prestigieuse et vivez une expérience alpine inoubliable.",
+      "en": "Méribel: Mountain refinement by private transfer. Travel to this prestigious destination and enjoy an unforgettable alpine experience.",
+      "de": "Méribel: Bergliche Raffinesse per Privattransfer. Reisen Sie zu diesem prestigeträchtigen Ziel und genießen Sie ein unvergessliches Alperlebnis."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Meribel : Transferts de Qualité",
+      "en": "Geneva Private Transfer Meribel: Quality Transfers",
+      "de": "Privattransfer Genf Meribel: Qualitative Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/meribel.mdx",
+      "en": "destinations/meribel.en.mdx",
+      "de": "destinations/meribel.de.mdx"
+    }
+  },
+  {
+    "slug": "meyrin",
+    "img": "/destinations_img/meyrin.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Meyrin : Service de Transport de Qualité",
+        "description": "Meyrin : Authenticité urbaine à explorer en taxi. Découvrez cette ville dynamique avec nos services de transport fiables."
+      },
+      "en": {
+        "title": "Geneva Taxi Meyrin: Reliable 7-Seater Transport Service",
+        "description": "Meyrin: Urban authenticity to explore by taxi. Discover this dynamic city with our reliable transport services."
+      },
+      "de": {
+        "title": "Taxi Genf Meyrin: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Meyrin: Urbane Authentizität per Taxi entdecken. Entdecken Sie diese dynamische Stadt mit unserem zuverlässigen Transportservice."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Meyrin",
+      "en": "Geneva to Meyrin",
+      "de": "Genf nach Meyrin"
+    },
+    "description": {
+      "fr": "Meyrin : Authenticité urbaine à explorer en taxi. Découvrez cette ville dynamique avec nos services de transport fiables.",
+      "en": "Meyrin: Urban authenticity to explore by taxi. Discover this dynamic city with our reliable transport services.",
+      "de": "Meyrin: Urbane Authentizität per Taxi entdecken. Entdecken Sie diese dynamische Stadt mit unserem zuverlässigen Transportservice."
+    },
+    "titles": {
+      "fr": "Taxi Genève Meyrin : Transport Fiable",
+      "en": "Geneva Taxi Meyrin: Reliable Transport",
+      "de": "Taxi Genf Meyrin: Zuverlässiger Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/meyrin.mdx",
+      "en": "destinations/meyrin.en.mdx",
+      "de": "destinations/meyrin.de.mdx"
+    }
+  },
+  {
+    "slug": "morgins",
+    "img": "/destinations_img/morgins.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Morgins : Service de Transport de Qualité",
+        "description": "Morgins : Charme alpin à portée de transfert privé. Laissez-nous vous conduire vers cette perle des montagnes pour une expérience mémorable."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Morgins: Reliable 7-Seater Transport Service",
+        "description": "Morgins: Alpine charm at your fingertips by private transfer. Let us take you to this mountain gem for a memorable experience."
+      },
+      "de": {
+        "title": "Privattransfer Genf Morgins: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Morgins: Alpiner Charme mit dem Privattransfer erreichbar. Lassen Sie sich von uns zu diesem Bergjuwel für ein unvergessliches Erlebnis bringen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Morgins",
+      "en": "Geneva to Morgins",
+      "de": "Genf nach Morgins"
+    },
+    "description": {
+      "fr": "Morgins : Charme alpin à portée de transfert privé. Laissez-nous vous conduire vers cette perle des montagnes pour une expérience mémorable.",
+      "en": "Morgins: Alpine charm at your fingertips by private transfer. Let us take you to this mountain gem for a memorable experience.",
+      "de": "Morgins: Alpiner Charme mit dem Privattransfer erreichbar. Lassen Sie sich von uns zu diesem Bergjuwel für ein unvergessliches Erlebnis bringen."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Morgins : Voyage Sans Stress",
+      "en": "Geneva Private Transfer Morgins: Stress-Free Ride",
+      "de": "Privattransfer Genf Morgins: Stressfreie Fahrt"
+    },
+    "contentFiles": {
+      "fr": "destinations/morgins.mdx",
+      "en": "destinations/morgins.en.mdx",
+      "de": "destinations/morgins.de.mdx"
+    }
+  },
+  {
+    "slug": "ollon",
+    "img": "/destinations_img/ollon.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Ollon : Service de Transport de Qualité",
+        "description": "Ollon : Sérénité champêtre accessible en taxi. Découvrez cette retraite paisible grâce à nos services de transport fiables."
+      },
+      "en": {
+        "title": "Geneva Taxi Ollon: Reliable 7-Seater Transport Service",
+        "description": "Ollon: Countryside serenity accessible by taxi. Discover this peaceful retreat with our reliable transport services."
+      },
+      "de": {
+        "title": "Taxi Genf Ollon: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Ollon: Ländliche Ruhe mit dem Taxi erreichbar. Entdecken Sie diesen friedlichen Rückzugsort mit unserem zuverlässigen Transportservice."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Ollon",
+      "en": "Geneva to Ollon",
+      "de": "Genf nach Ollon"
+    },
+    "description": {
+      "fr": "Ollon : Sérénité champêtre accessible en taxi. Découvrez cette retraite paisible grâce à nos services de transport fiables.",
+      "en": "Ollon: Countryside serenity accessible by taxi. Discover this peaceful retreat with our reliable transport services.",
+      "de": "Ollon: Ländliche Ruhe mit dem Taxi erreichbar. Entdecken Sie diesen friedlichen Rückzugsort mit unserem zuverlässigen Transportservice."
+    },
+    "titles": {
+      "fr": "Taxi Genève Ollon : Transferts Pratiques",
+      "en": "Geneva Taxi Ollon: Convenient Transfers",
+      "de": "Taxi Genf Ollon: Bequeme Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/ollon.mdx",
+      "en": "destinations/ollon.en.mdx",
+      "de": "destinations/ollon.de.mdx"
+    }
+  },
+  {
+    "slug": "peney",
+    "img": "/destinations_img/peney.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Peney : Service de Transport de Qualité",
+        "description": "Peney : Tranquillité champêtre à découvrir en taxi. Laissez-nous vous conduire vers ce havre de paix pour une escapade ressourçante."
+      },
+      "en": {
+        "title": "Geneva Taxi Peney: Reliable 7-Seater Transport Service",
+        "description": "Peney: Countryside tranquility to discover by taxi. Let us drive you to this haven of peace for a revitalizing getaway."
+      },
+      "de": {
+        "title": "Taxi Genf Peney: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Peney: Ländliche Ruhe per Taxi entdecken. Lassen Sie sich von uns zu diesem friedlichen Ort für eine erholsame Auszeit fahren."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Peney",
+      "en": "Geneva to Peney",
+      "de": "Genf nach Peney"
+    },
+    "description": {
+      "fr": "Peney : Tranquillité champêtre à découvrir en taxi. Laissez-nous vous conduire vers ce havre de paix pour une escapade ressourçante.",
+      "en": "Peney: Countryside tranquility to discover by taxi. Let us drive you to this haven of peace for a revitalizing getaway.",
+      "de": "Peney: Ländliche Ruhe per Taxi entdecken. Lassen Sie sich von uns zu diesem friedlichen Ort für eine erholsame Auszeit fahren."
+    },
+    "titles": {
+      "fr": "Taxi Genève Peney : Transport de Confiance",
+      "en": "Geneva Taxi Peney: Trusted Transport",
+      "de": "Taxi Genf Peney: Vertrauensvoller Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/peney.mdx",
+      "en": "destinations/peney.en.mdx",
+      "de": "destinations/peney.de.mdx"
+    }
+  },
+  {
+    "slug": "peron",
+    "img": "/destinations_img/peron.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Péron : Service de Transport de Qualité",
+        "description": "Péron : Authenticité villageoise à portée de taxi. Explorez ce coin de charme rural avec nos services de transport pratiques."
+      },
+      "en": {
+        "title": "Geneva Taxi Péron: Reliable 7-Seater Transport Service",
+        "description": "Péron: Village authenticity within taxi reach. Explore this charming rural spot with our practical transport services."
+      },
+      "de": {
+        "title": "Taxi Genf Péron: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Péron: Dorf-Authentizität per Taxi erreichbar. Erkunden Sie diesen charmanten ländlichen Ort mit unserem praktischen Transportservice."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Péron",
+      "en": "Geneva to Péron",
+      "de": "Genf nach Péron"
+    },
+    "description": {
+      "fr": "Péron : Authenticité villageoise à portée de taxi. Explorez ce coin de charme rural avec nos services de transport pratiques.",
+      "en": "Péron: Village authenticity within taxi reach. Explore this charming rural spot with our practical transport services.",
+      "de": "Péron: Dorf-Authentizität per Taxi erreichbar. Erkunden Sie diesen charmanten ländlichen Ort mit unserem praktischen Transportservice."
+    },
+    "titles": {
+      "fr": "Taxi Genève Péron : Déplacez-vous en Toute Sérénité",
+      "en": "Geneva Taxi Péron: Stress-Free Travel",
+      "de": "Taxi Genf Péron: Stressfreie Fahrt"
+    },
+    "contentFiles": {
+      "fr": "destinations/peron.mdx",
+      "en": "destinations/peron.en.mdx",
+      "de": "destinations/peron.de.mdx"
+    }
+  },
+  {
+    "slug": "pougny",
+    "img": "/destinations_img/pougny.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Pougny : Service de Transport de Qualité",
+        "description": "Pougny : Sérénité rurale à explorer en taxi. Optez pour nos services de transport et découvrez ce havre paisible en toute simplicité."
+      },
+      "en": {
+        "title": "Geneva Taxi Pougny: Reliable 7-Seater Transport Service",
+        "description": "Pougny: Rural serenity to explore by taxi. Choose our transport services and discover this peaceful haven with ease."
+      },
+      "de": {
+        "title": "Taxi Genf Pougny: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Pougny: Ländliche Ruhe per Taxi erkunden. Wählen Sie unseren Transportservice und entdecken Sie dieses friedliche Refugium ganz entspannt."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Pougny",
+      "en": "Geneva to Pougny",
+      "de": "Genf nach Pougny"
+    },
+    "description": {
+      "fr": "Pougny : Sérénité rurale à explorer en taxi. Optez pour nos services de transport et découvrez ce havre paisible en toute simplicité.",
+      "en": "Pougny: Rural serenity to explore by taxi. Choose our transport services and discover this peaceful haven with ease.",
+      "de": "Pougny: Ländliche Ruhe per Taxi erkunden. Wählen Sie unseren Transportservice und entdecken Sie dieses friedliche Refugium ganz entspannt."
+    },
+    "titles": {
+      "fr": "Taxi Genève Pougny : Transferts Confortables",
+      "en": "Geneva Taxi Pougny: Comfortable Transfers",
+      "de": "Taxi Genf Pougny: Bequeme Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/pougny.mdx",
+      "en": "destinations/pougny.en.mdx",
+      "de": "destinations/pougny.de.mdx"
+    }
+  },
+  {
+    "slug": "prevessin-moens",
+    "img": "/destinations_img/prevessin-moens.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Prévessin-Moëns : Service de Transport",
+        "description": "Prévessin-Moëns : Charme villageois en taxi. Laissez-nous vous conduire vers cette destination paisible où tradition et modernité se rencontrent."
+      },
+      "en": {
+        "title": "Geneva Taxi Prévessin-Moëns: Reliable 7-Seater Transport Service",
+        "description": "Prévessin-Moëns: Village charm by taxi. Let us drive you to this peaceful destination where tradition and modernity meet."
+      },
+      "de": {
+        "title": "Taxi Genf Prévessin-Moëns: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Prévessin-Moëns: Dorfcharme mit dem Taxi. Lassen Sie sich zu diesem ruhigen Ziel fahren, wo Tradition und Moderne aufeinandertreffen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Prévessin-Moëns",
+      "en": "Geneva to Prévessin-Moëns",
+      "de": "Genf nach Prévessin-Moëns"
+    },
+    "description": {
+      "fr": "Prévessin-Moëns : Charme villageois en taxi. Laissez-nous vous conduire vers cette destination paisible où tradition et modernité se rencontrent.",
+      "en": "Prévessin-Moëns: Village charm by taxi. Let us drive you to this peaceful destination where tradition and modernity meet.",
+      "de": "Prévessin-Moëns: Dorfcharme mit dem Taxi. Lassen Sie sich zu diesem ruhigen Ziel fahren, wo Tradition und Moderne aufeinandertreffen."
+    },
+    "titles": {
+      "fr": "Taxi Genève Prévessin-Moëns : Service de Taxi de Qualité",
+      "en": "Geneva Taxi Prévessin-Moëns: Quality Taxi Service",
+      "de": "Taxi Genf Prévessin-Moëns: Qualitativer Taxiservice"
+    },
+    "contentFiles": {
+      "fr": "destinations/prevessin-moens.mdx",
+      "en": "destinations/prevessin-moens.en.mdx",
+      "de": "destinations/prevessin-moens.de.mdx"
+    }
+  },
+  {
+    "slug": "russin",
+    "img": "/destinations_img/russin.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Russin : Service de Transport de Qualité",
+        "description": "Russin : Authenticité champêtre à portée de taxi. Voyagez avec style vers ce havre de tranquillité et découvrez son charme rural."
+      },
+      "en": {
+        "title": "Geneva Taxi Russin: Reliable 7-Seater Transport Service",
+        "description": "Russin: Rural authenticity within taxi reach. Travel in style to this haven of tranquility and discover its countryside charm."
+      },
+      "de": {
+        "title": "Taxi Genf Russin: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Russin: Ländliche Authentizität per Taxi erreichbar. Reisen Sie stilvoll zu diesem Ort der Ruhe und entdecken Sie seinen ländlichen Charme."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Russin",
+      "en": "Geneva to Russin",
+      "de": "Genf nach Russin"
+    },
+    "description": {
+      "fr": "Russin : Authenticité champêtre à portée de taxi. Voyagez avec style vers ce havre de tranquillité et découvrez son charme rural.",
+      "en": "Russin: Rural authenticity within taxi reach. Travel in style to this haven of tranquility and discover its countryside charm.",
+      "de": "Russin: Ländliche Authentizität per Taxi erreichbar. Reisen Sie stilvoll zu diesem Ort der Ruhe und entdecken Sie seinen ländlichen Charme."
+    },
+    "titles": {
+      "fr": "Taxi Genève Russin : Service de Taxi de Qualité",
+      "en": "Geneva Taxi Russin: Quality Taxi Service",
+      "de": "Taxi Genf Russin: Qualitativer Taxiservice"
+    },
+    "contentFiles": {
+      "fr": "destinations/russin.mdx",
+      "en": "destinations/russin.en.mdx",
+      "de": "destinations/russin.de.mdx"
+    }
+  },
+  {
+    "slug": "saas-fee",
+    "img": "/destinations_img/saas-fee.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Saas-Fee : Service de Transport de Qualité",
+        "description": "Saas-Fee : Évasion alpine en transfert privé. Optez pour nos services de transport et découvrez ce paradis des montagnes avec confort et style."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Saas-Fee: Reliable 7-Seater Transport Service",
+        "description": "Saas-Fee: Alpine escape by private transfer. Choose our transport services and discover this mountain paradise with comfort and style."
+      },
+      "de": {
+        "title": "Privattransfer Genf Saas-Fee: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Saas-Fee: Alpine Auszeit mit dem Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Bergparadies komfortabel und stilvoll."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Saas-Fee",
+      "en": "Geneva to Saas-Fee",
+      "de": "Genf nach Saas-Fee"
+    },
+    "description": {
+      "fr": "Saas-Fee : Évasion alpine en transfert privé. Optez pour nos services de transport et découvrez ce paradis des montagnes avec confort et style.",
+      "en": "Saas-Fee: Alpine escape by private transfer. Choose our transport services and discover this mountain paradise with comfort and style.",
+      "de": "Saas-Fee: Alpine Auszeit mit dem Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Bergparadies komfortabel und stilvoll."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Saas-Fee : Service de Transfert Privé de Qualité",
+      "en": "Geneva Private Transfer Saas-Fee: Quality Private Transfer Service",
+      "de": "Privattransfer Genf Saas-Fee: Qualitativer Privattransferservice"
+    },
+    "contentFiles": {
+      "fr": "destinations/saas-fee.mdx",
+      "en": "destinations/saas-fee.en.mdx",
+      "de": "destinations/saas-fee.de.mdx"
+    }
+  },
+  {
+    "slug": "saint-genis-pouilly",
+    "img": "/destinations_img/saint-genis-pouilly.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Saint-Genis-Pouilly : Service de Transport",
+        "description": "Saint-Genis-Pouilly : Harmonie campagnarde en taxi. Laissez-nous vous guider vers cette destination paisible où nature et tranquillité s'entrelacent."
+      },
+      "en": {
+        "title": "Geneva Taxi Saint-Genis-Pouilly: Reliable 7-Seater Transport Service",
+        "description": "Saint-Genis-Pouilly: Rural harmony by taxi. Let us take you to this peaceful destination where nature and tranquility blend."
+      },
+      "de": {
+        "title": "Taxi Genf Saint-Genis-Pouilly: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Saint-Genis-Pouilly: Ländliche Harmonie per Taxi. Lassen Sie sich zu diesem ruhigen Ziel bringen, wo Natur und Ruhe verschmelzen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Saint-Genis-Pouilly",
+      "en": "Geneva to Saint-Genis-Pouilly",
+      "de": "Genf nach Saint-Genis-Pouilly"
+    },
+    "description": {
+      "fr": "Saint-Genis-Pouilly : Harmonie campagnarde en taxi. Laissez-nous vous guider vers cette destination paisible où nature et tranquillité s'entrelacent.",
+      "en": "Saint-Genis-Pouilly: Rural harmony by taxi. Let us take you to this peaceful destination where nature and tranquility blend.",
+      "de": "Saint-Genis-Pouilly: Ländliche Harmonie per Taxi. Lassen Sie sich zu diesem ruhigen Ziel bringen, wo Natur und Ruhe verschmelzen."
+    },
+    "titles": {
+      "fr": "Taxi Genève Saint-Genis-Pouilly : Votre Partenaire de Voyage",
+      "en": "Geneva Taxi Saint-Genis-Pouilly: Your Travel Partner",
+      "de": "Taxi Genf Saint-Genis-Pouilly: Ihr Reisepartner"
+    },
+    "contentFiles": {
+      "fr": "destinations/saint-genis-pouilly.mdx",
+      "en": "destinations/saint-genis-pouilly.en.mdx",
+      "de": "destinations/saint-genis-pouilly.de.mdx"
+    }
+  },
+  {
+    "slug": "saint-jean-de-gonville",
+    "img": "/destinations_img/saint-jean-de-gonville.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Saint-Jean-de-Gonville : Service de Transport",
+        "description": "Saint-Jean-de-Gonville : Authenticité villageoise en taxi. Découvrez ce coin de charme rural avec nos services de transport fiables."
+      },
+      "en": {
+        "title": "Geneva Taxi Saint-Jean-de-Gonville: Reliable 7-Seater Transport Service",
+        "description": "Saint-Jean-de-Gonville: Village authenticity by taxi. Discover this rural gem with our reliable transport services."
+      },
+      "de": {
+        "title": "Taxi Genf Saint-Jean-de-Gonville: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Saint-Jean-de-Gonville: Dorf-Authentizität per Taxi. Entdecken Sie dieses ländliche Juwel mit unserem zuverlässigen Transportservice."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Saint-Jean-de-Gonville",
+      "en": "Geneva to Saint-Jean-de-Gonville",
+      "de": "Genf nach Saint-Jean-de-Gonville"
+    },
+    "description": {
+      "fr": "Saint-Jean-de-Gonville : Authenticité villageoise en taxi. Découvrez ce coin de charme rural avec nos services de transport fiables.",
+      "en": "Saint-Jean-de-Gonville: Village authenticity by taxi. Discover this rural gem with our reliable transport services.",
+      "de": "Saint-Jean-de-Gonville: Dorf-Authentizität per Taxi. Entdecken Sie dieses ländliche Juwel mit unserem zuverlässigen Transportservice."
+    },
+    "titles": {
+      "fr": "Taxi Genève Saint-Jean-de-Gonville : Transport de Qualité",
+      "en": "Geneva Taxi Saint-Jean-de-Gonville: Quality Transport",
+      "de": "Taxi Genf Saint-Jean-de-Gonville: Qualitativer Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/saint-jean-de-gonville.mdx",
+      "en": "destinations/saint-jean-de-gonville.en.mdx",
+      "de": "destinations/saint-jean-de-gonville.de.mdx"
+    }
+  },
+  {
+    "slug": "samoens",
+    "img": "/destinations_img/samoens.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Samoëns : Service de Transport de Qualité",
+        "description": "Samoëns : Authenticité alpine en transfert privé. Optez pour nos services de transport et explorez ce village de montagne chargé d'histoire."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Samoëns: Reliable 7-Seater Transport Service",
+        "description": "Samoëns: Alpine authenticity by private transfer. Choose our transport services and explore this historic mountain village."
+      },
+      "de": {
+        "title": "Privattransfer Genf Samoëns: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Samoëns: Alpine Authentizität per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses historische Bergdorf."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Samoëns",
+      "en": "Geneva to Samoëns",
+      "de": "Genf nach Samoëns"
+    },
+    "description": {
+      "fr": "Samoëns : Authenticité alpine en transfert privé. Optez pour nos services de transport et explorez ce village de montagne chargé d'histoire.",
+      "en": "Samoëns: Alpine authenticity by private transfer. Choose our transport services and explore this historic mountain village.",
+      "de": "Samoëns: Alpine Authentizität per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses historische Bergdorf."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Samoëns : Voyage Agréable",
+      "en": "Geneva Private Transfer Samoëns: Pleasant Journey",
+      "de": "Privattransfer Genf Samoëns: Angenehme Reise"
+    },
+    "contentFiles": {
+      "fr": "destinations/samoens.mdx",
+      "en": "destinations/samoens.en.mdx",
+      "de": "destinations/samoens.de.mdx"
+    }
+  },
+  {
+    "slug": "sergy",
+    "img": "/destinations_img/sergy.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Sergy : Service de Transport de Qualité",
+        "description": "Sergy : Équilibre campagnard à portée de taxi. Laissez-nous vous conduire vers ce havre de tranquillité où nature et commodités se rencontrent."
+      },
+      "en": {
+        "title": "Geneva Taxi Sergy: Reliable 7-Seater Transport Service",
+        "description": "Sergy: Rural balance within reach by taxi. Let us drive you to this peaceful spot where nature and convenience meet."
+      },
+      "de": {
+        "title": "Taxi Genf Sergy: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Sergy: Ländliches Gleichgewicht per Taxi erreichbar. Lassen Sie sich von uns zu diesem ruhigen Ort bringen, wo Natur und Komfort aufeinandertreffen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Sergy",
+      "en": "Geneva to Sergy",
+      "de": "Genf nach Sergy"
+    },
+    "description": {
+      "fr": "Sergy : Équilibre campagnard à portée de taxi. Laissez-nous vous conduire vers ce havre de tranquillité où nature et commodités se rencontrent.",
+      "en": "Sergy: Rural balance within reach by taxi. Let us drive you to this peaceful spot where nature and convenience meet.",
+      "de": "Sergy: Ländliches Gleichgewicht per Taxi erreichbar. Lassen Sie sich von uns zu diesem ruhigen Ort bringen, wo Natur und Komfort aufeinandertreffen."
+    },
+    "titles": {
+      "fr": "Taxi Genève Sergy : Transferts Faciles",
+      "en": "Geneva Taxi Sergy: Easy Transfers",
+      "de": "Taxi Genf Sergy: Einfache Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/sergy.mdx",
+      "en": "destinations/sergy.en.mdx",
+      "de": "destinations/sergy.de.mdx"
+    }
+  },
+  {
+    "slug": "thoiry",
+    "img": "/destinations_img/thoiry.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Thoiry : Service de Transport de Qualité",
+        "description": "Thoiry : Charme champêtre accessible en taxi. Découvrez ce coin de sérénité avec nos services de transport pratiques."
+      },
+      "en": {
+        "title": "Geneva Taxi Thoiry: Reliable 7-Seater Transport Service",
+        "description": "Thoiry: Countryside charm accessible by taxi. Discover this peaceful spot with our convenient transport services."
+      },
+      "de": {
+        "title": "Taxi Genf Thoiry: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Thoiry: Ländlicher Charme mit dem Taxi erreichbar. Entdecken Sie diesen ruhigen Ort mit unserem bequemen Transportservice."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Thoiry",
+      "en": "Geneva to Thoiry",
+      "de": "Genf nach Thoiry"
+    },
+    "description": {
+      "fr": "Thoiry : Charme champêtre accessible en taxi. Découvrez ce coin de sérénité avec nos services de transport pratiques.",
+      "en": "Thoiry: Countryside charm accessible by taxi. Discover this peaceful spot with our convenient transport services.",
+      "de": "Thoiry: Ländlicher Charme mit dem Taxi erreichbar. Entdecken Sie diesen ruhigen Ort mit unserem bequemen Transportservice."
+    },
+    "titles": {
+      "fr": "Taxi Genève Thoiry : Voyage Sans Stress",
+      "en": "Geneva Taxi Thoiry: Stress-Free Travel",
+      "de": "Taxi Genf Thoiry: Stressfreie Reise"
+    },
+    "contentFiles": {
+      "fr": "destinations/thoiry.mdx",
+      "en": "destinations/thoiry.en.mdx",
+      "de": "destinations/thoiry.de.mdx"
+    }
+  },
+  {
+    "slug": "thonon-les-bains",
+    "img": "/destinations_img/thonon-les-bains.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Thonon-les-Bains : Service de Transport",
+        "description": "Thonon-les-Bains : Découvrez cette station thermale française au bord du lac Léman, ses plages, ses spas et sa gastronomie. Explorez Thonon-les-Bains en taxi."
+      },
+      "en": {
+        "title": "Geneva Taxi Thonon-les-Bains: Reliable 7-Seater Transport Service",
+        "description": "Thonon-les-Bains: Discover this French spa town on Lake Geneva, its beaches, spas, and gastronomy. Explore Thonon-les-Bains by taxi."
+      },
+      "de": {
+        "title": "Taxi Genf Thonon-les-Bains: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Thonon-les-Bains: Entdecken Sie diese französische Kurstadt am Genfersee, ihre Strände, Spas und Gastronomie. Erkunden Sie Thonon-les-Bains mit dem Taxi."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Thonon-les-Bains",
+      "en": "Geneva to Thonon-les-Bains",
+      "de": "Genf nach Thonon-les-Bains"
+    },
+    "description": {
+      "fr": "Thonon-les-Bains : Découvrez cette station thermale française au bord du lac Léman, ses plages, ses spas et sa gastronomie. Explorez Thonon-les-Bains en taxi.",
+      "en": "Thonon-les-Bains: Discover this French spa town on Lake Geneva, its beaches, spas, and gastronomy. Explore Thonon-les-Bains by taxi.",
+      "de": "Thonon-les-Bains: Entdecken Sie diese französische Kurstadt am Genfersee, ihre Strände, Spas und Gastronomie. Erkunden Sie Thonon-les-Bains mit dem Taxi."
+    },
+    "titles": {
+      "fr": "Taxi Genève Thonon-les-Bains : Transport de Qualité",
+      "en": "Geneva Taxi Thonon-les-Bains: Quality Transport",
+      "de": "Taxi Genf Thonon-les-Bains: Qualitativer Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/thonon-les-bains.mdx",
+      "en": "destinations/thonon-les-bains.en.mdx",
+      "de": "destinations/thonon-les-bains.de.mdx"
+    }
+  },
+  {
+    "slug": "tignes",
+    "img": "/destinations_img/tignes.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Tignes : Service de Transport de Qualité",
+        "description": "Tignes : Aventure alpine en transfert privé. Optez pour nos services de transport et explorez ce paradis des sports d'hiver avec aisance."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Tignes: Reliable 7-Seater Transport Service",
+        "description": "Tignes: Alpine adventure by private transfer. Choose our transport services and explore this winter sports paradise with ease."
+      },
+      "de": {
+        "title": "Privattransfer Genf Tignes: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Tignes: Alpines Abenteuer per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Wintersportparadies ganz entspannt."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Tignes",
+      "en": "Geneva to Tignes",
+      "de": "Genf nach Tignes"
+    },
+    "description": {
+      "fr": "Tignes : Aventure alpine en transfert privé. Optez pour nos services de transport et explorez ce paradis des sports d'hiver avec aisance.",
+      "en": "Tignes: Alpine adventure by private transfer. Choose our transport services and explore this winter sports paradise with ease.",
+      "de": "Tignes: Alpines Abenteuer per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Wintersportparadies ganz entspannt."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Tignes : Transport de Confiance",
+      "en": "Geneva Private Transfer Tignes: Trusted Transport",
+      "de": "Privattransfer Genf Tignes: Vertrauensvoller Transport"
+    },
+    "contentFiles": {
+      "fr": "destinations/tignes.mdx",
+      "en": "destinations/tignes.en.mdx",
+      "de": "destinations/tignes.de.mdx"
+    }
+  },
+  {
+    "slug": "torgon",
+    "img": "/destinations_img/torgon.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Torgon : Service de Transport de Qualité",
+        "description": "Torgon : Refuge alpin en transfert privé. Laissez-nous vous guider vers ce havre de tranquillité où montagnes et détente se rejoignent."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Torgon: Reliable 7-Seater Transport Service",
+        "description": "Torgon: Alpine refuge by private transfer. Let us guide you to this haven of tranquility where mountains and relaxation meet."
+      },
+      "de": {
+        "title": "Privattransfer Genf Torgon: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Torgon: Alpiner Rückzugsort mit dem Privattransfer. Lassen Sie sich von uns zu diesem Ruhepol bringen, wo Berge und Entspannung sich begegnen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Torgon",
+      "en": "Geneva to Torgon",
+      "de": "Genf nach Torgon"
+    },
+    "description": {
+      "fr": "Torgon : Refuge alpin en transfert privé. Laissez-nous vous guider vers ce havre de tranquillité où montagnes et détente se rejoignent.",
+      "en": "Torgon: Alpine refuge by private transfer. Let us guide you to this haven of tranquility where mountains and relaxation meet.",
+      "de": "Torgon: Alpiner Rückzugsort mit dem Privattransfer. Lassen Sie sich von uns zu diesem Ruhepol bringen, wo Berge und Entspannung sich begegnen."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Torgon : Votre Service de Voyage",
+      "en": "Geneva Private Transfer Torgon: Your Travel Service",
+      "de": "Privattransfer Genf Torgon: Ihr Reiseservice"
+    },
+    "contentFiles": {
+      "fr": "destinations/torgon.mdx",
+      "en": "destinations/torgon.en.mdx",
+      "de": "destinations/torgon.de.mdx"
+    }
+  },
+  {
+    "slug": "val-d-isere",
+    "img": "/destinations_img/val-d-isere.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Val-d'Isère : Service de Transport de Qualité",
+        "description": "Val-d'Isère : Élégance alpine en transfert privé. Optez pour nos services de transport et explorez ce bijou des montagnes avec style."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Val-d'Isère: Reliable 7-Seater Transport Service",
+        "description": "Val-d'Isère: Alpine elegance by private transfer. Choose our transport services and explore this mountain gem in style."
+      },
+      "de": {
+        "title": "Privattransfer Genf Val-d'Isère: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Val-d'Isère: Alpine Eleganz per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Bergjuwel stilvoll."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Val-d'Isère",
+      "en": "Geneva to Val-d'Isère",
+      "de": "Genf nach Val-d'Isère"
+    },
+    "description": {
+      "fr": "Val-d'Isère : Élégance alpine en transfert privé. Optez pour nos services de transport et explorez ce bijou des montagnes avec style.",
+      "en": "Val-d'Isère: Alpine elegance by private transfer. Choose our transport services and explore this mountain gem in style.",
+      "de": "Val-d'Isère: Alpine Eleganz per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Bergjuwel stilvoll."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Val-d'Isère : Voyage en Toute Sérénité",
+      "en": "Geneva Private Transfer Val-d'Isère: Peaceful Journey",
+      "de": "Privattransfer Genf Val-d'Isère: Entspannte Reise"
+    },
+    "contentFiles": {
+      "fr": "destinations/val-d-isere.mdx",
+      "en": "destinations/val-d-isere.en.mdx",
+      "de": "destinations/val-d-isere.de.mdx"
+    }
+  },
+  {
+    "slug": "val-thorens",
+    "img": "/destinations_img/val-thorens.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Val Thorens : Service de Transport de Qualité",
+        "description": "Val Thorens : Évasion alpine en transfert privé. Laissez-nous vous conduire vers ce sommet des montagnes pour une expérience hivernale inoubliable."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Val Thorens: Reliable 7-Seater Transport Service",
+        "description": "Val Thorens: Alpine escape by private transfer. Let us take you to this mountain peak for an unforgettable winter experience."
+      },
+      "de": {
+        "title": "Privattransfer Genf Val Thorens: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Val Thorens: Alpine Auszeit mit dem Privattransfer. Lassen Sie sich zu diesem Gipfel bringen für ein unvergessliches Wintererlebnis."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Val Thorens",
+      "en": "Geneva to Val Thorens",
+      "de": "Genf nach Val Thorens"
+    },
+    "description": {
+      "fr": "Val Thorens : Évasion alpine en transfert privé. Laissez-nous vous conduire vers ce sommet des montagnes pour une expérience hivernale inoubliable.",
+      "en": "Val Thorens: Alpine escape by private transfer. Let us take you to this mountain peak for an unforgettable winter experience.",
+      "de": "Val Thorens: Alpine Auszeit mit dem Privattransfer. Lassen Sie sich zu diesem Gipfel bringen für ein unvergessliches Wintererlebnis."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Val Thorens : Transferts Confortables",
+      "en": "Geneva Private Transfer Val Thorens: Comfortable Transfers",
+      "de": "Privattransfer Genf Val Thorens: Bequeme Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/val-thorens.mdx",
+      "en": "destinations/val-thorens.en.mdx",
+      "de": "destinations/val-thorens.de.mdx"
+    }
+  },
+  {
+    "slug": "valmorel",
+    "img": "/destinations_img/valmorel.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Valmorel : Service de Transport de Qualité",
+        "description": "Valmorel : Charme alpin en transfert privé. Optez pour nos services de transport et découvrez ce village montagnard empreint d'authenticité."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Valmorel: Reliable 7-Seater Transport Service",
+        "description": "Valmorel: Alpine charm by private transfer. Choose our transport services and discover this authentic mountain village."
+      },
+      "de": {
+        "title": "Privattransfer Genf Valmorel: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Valmorel: Alpiner Charme per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses authentische Bergdorf."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Valmorel",
+      "en": "Geneva to Valmorel",
+      "de": "Genf nach Valmorel"
+    },
+    "description": {
+      "fr": "Valmorel : Charme alpin en transfert privé. Optez pour nos services de transport et découvrez ce village montagnard empreint d'authenticité.",
+      "en": "Valmorel: Alpine charm by private transfer. Choose our transport services and discover this authentic mountain village.",
+      "de": "Valmorel: Alpiner Charme per Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses authentische Bergdorf."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Valmorel : Transferts de Qualité",
+      "en": "Geneva Private Transfer Valmorel: Quality Transfers",
+      "de": "Privattransfer Genf Valmorel: Qualitative Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/valmorel.mdx",
+      "en": "destinations/valmorel.en.mdx",
+      "de": "destinations/valmorel.de.mdx"
+    }
+  },
+  {
+    "slug": "verbier",
+    "img": "/destinations_img/verbier.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Verbier : Service de Transport de Qualité",
+        "description": "Verbier : Élégance alpine en transfert privé. Laissez-nous vous guider vers ce joyau des montagnes suisses pour une expérience mémorable."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Verbier: Reliable 7-Seater Transport Service",
+        "description": "Verbier: Alpine elegance by private transfer. Let us guide you to this Swiss mountain gem for a memorable experience."
+      },
+      "de": {
+        "title": "Privattransfer Genf Verbier: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Verbier: Alpine Eleganz per Privattransfer. Lassen Sie sich von uns zu diesem Schweizer Bergjuwel für ein unvergessliches Erlebnis bringen."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Verbier",
+      "en": "Geneva to Verbier",
+      "de": "Genf nach Verbier"
+    },
+    "description": {
+      "fr": "Verbier : Élégance alpine en transfert privé. Laissez-nous vous guider vers ce joyau des montagnes suisses pour une expérience mémorable.",
+      "en": "Verbier: Alpine elegance by private transfer. Let us guide you to this Swiss mountain gem for a memorable experience.",
+      "de": "Verbier: Alpine Eleganz per Privattransfer. Lassen Sie sich von uns zu diesem Schweizer Bergjuwel für ein unvergessliches Erlebnis bringen."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Verbier : Voyage Sans Stress",
+      "en": "Geneva Private Transfer Verbier: Stress-Free Ride",
+      "de": "Privattransfer Genf Verbier: Stressfreie Fahrt"
+    },
+    "contentFiles": {
+      "fr": "destinations/verbier.mdx",
+      "en": "destinations/verbier.en.mdx",
+      "de": "destinations/verbier.de.mdx"
+    }
+  },
+  {
+    "slug": "vernier",
+    "img": "/destinations_img/vernier.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Vernier : Service de Transport de Qualité",
+        "description": "Vernier : Authenticité urbaine à portée de taxi. Voyagez avec confort vers cette destination dynamique où histoire et modernité se côtoient."
+      },
+      "en": {
+        "title": "Geneva Taxi Vernier: Reliable 7-Seater Transport Service",
+        "description": "Vernier: Urban authenticity within taxi reach. Travel comfortably to this dynamic destination where history meets modernity."
+      },
+      "de": {
+        "title": "Taxi Genf Vernier: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Vernier: Urbane Authentizität per Taxi erreichbar. Reisen Sie bequem zu diesem dynamischen Ziel, wo Geschichte auf Moderne trifft."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Vernier",
+      "en": "Geneva to Vernier",
+      "de": "Genf nach Vernier"
+    },
+    "description": {
+      "fr": "Vernier : Authenticité urbaine à portée de taxi. Voyagez avec confort vers cette destination dynamique où histoire et modernité se côtoient.",
+      "en": "Vernier: Urban authenticity within taxi reach. Travel comfortably to this dynamic destination where history meets modernity.",
+      "de": "Vernier: Urbane Authentizität per Taxi erreichbar. Reisen Sie bequem zu diesem dynamischen Ziel, wo Geschichte auf Moderne trifft."
+    },
+    "titles": {
+      "fr": "Taxi Genève Vernier : Transferts Confortables",
+      "en": "Geneva Taxi Vernier: Comfortable Transfers",
+      "de": "Taxi Genf Vernier: Bequeme Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/vernier.mdx",
+      "en": "destinations/vernier.en.mdx",
+      "de": "destinations/vernier.de.mdx"
+    }
+  },
+  {
+    "slug": "yvoire",
+    "img": "/destinations_img/yvoire.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Yvoire : Service de Transport de Qualité",
+        "description": "Yvoire en taxi : découvrez ce charmant village médiéval français au bord du lac Léman, ses jardins, ses ruelles pavées et son patrimoine."
+      },
+      "en": {
+        "title": "Geneva Taxi Yvoire: Reliable 7-Seater Transport Service",
+        "description": "Yvoire by taxi: discover this charming French medieval village on Lake Geneva, its gardens, cobbled streets, and heritage."
+      },
+      "de": {
+        "title": "Taxi Genf Yvoire: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Yvoire mit dem Taxi: Entdecken Sie dieses charmante französische Mittelalterdorf am Genfersee, seine Gärten, gepflasterten Gassen und sein Erbe."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Yvoire",
+      "en": "Geneva to Yvoire",
+      "de": "Genf nach Yvoire"
+    },
+    "description": {
+      "fr": "Yvoire en taxi : découvrez ce charmant village médiéval français au bord du lac Léman, ses jardins, ses ruelles pavées et son patrimoine.",
+      "en": "Yvoire by taxi: discover this charming French medieval village on Lake Geneva, its gardens, cobbled streets, and heritage.",
+      "de": "Yvoire mit dem Taxi: Entdecken Sie dieses charmante französische Mittelalterdorf am Genfersee, seine Gärten, gepflasterten Gassen und sein Erbe."
+    },
+    "titles": {
+      "fr": "Taxi Genève Yvoire : Voyage Agréable",
+      "en": "Geneva Taxi Yvoire: Pleasant Journey",
+      "de": "Taxi Genf Yvoire: Angenehme Reise"
+    },
+    "contentFiles": {
+      "fr": "destinations/yvoire.mdx",
+      "en": "destinations/yvoire.en.mdx",
+      "de": "destinations/yvoire.de.mdx"
+    }
+  },
+  {
+    "slug": "zermatt",
+    "img": "/destinations_img/zermatt.webp",
+    "seo": {
+      "fr": {
+        "title": "Transfert Privé Genève Zermatt : Service de Transport de Qualité",
+        "description": "Zermatt : Aventure alpine en transfert privé. Optez pour nos services de transport et découvrez ce paradis des montagnes suisses avec aisance."
+      },
+      "en": {
+        "title": "Geneva Private Transfer Zermatt: Reliable 7-Seater Transport Service",
+        "description": "Zermatt: Alpine adventure by private transfer. Choose our transport services and discover this Swiss mountain paradise with ease."
+      },
+      "de": {
+        "title": "Privattransfer Genf Zermatt: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Zermatt: Alpine Abenteuer mit dem Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Schweizer Bergparadies ganz entspannt."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Zermatt",
+      "en": "Geneva to Zermatt",
+      "de": "Genf nach Zermatt"
+    },
+    "description": {
+      "fr": "Zermatt : Aventure alpine en transfert privé. Optez pour nos services de transport et découvrez ce paradis des montagnes suisses avec aisance.",
+      "en": "Zermatt: Alpine adventure by private transfer. Choose our transport services and discover this Swiss mountain paradise with ease.",
+      "de": "Zermatt: Alpine Abenteuer mit dem Privattransfer. Wählen Sie unseren Transportservice und entdecken Sie dieses Schweizer Bergparadies ganz entspannt."
+    },
+    "titles": {
+      "fr": "Transfert Privé Genève Zermatt : Votre Service de Voyage",
+      "en": "Geneva Private Transfer Zermatt: Your Travel Service",
+      "de": "Privattransfer Genf Zermatt: Ihr Reiseservice"
+    },
+    "contentFiles": {
+      "fr": "destinations/zermatt.mdx",
+      "en": "destinations/zermatt.en.mdx",
+      "de": "destinations/zermatt.de.mdx"
+    }
+  },
+  {
+    "slug": "zurich",
+    "img": "/destinations_img/zurich.webp",
+    "seo": {
+      "fr": {
+        "title": "Taxi Genève Zurich : Service de Transport de Qualité",
+        "description": "Zurich : Explorez cette ville suisse dynamique, son riche patrimoine culturel, ses musées, sa vie nocturne et sa scène gastronomique. Découvrez Zurich en taxi."
+      },
+      "en": {
+        "title": "Geneva Taxi Zurich: Reliable 7-Seater Transport Service",
+        "description": "Zurich: Explore this vibrant Swiss city, its rich cultural heritage, museums, nightlife, and gastronomy. Discover Zurich by taxi."
+      },
+      "de": {
+        "title": "Taxi Genf Zürich: Zuverlässiger 7-Sitzer Transportservice",
+        "description": "Zürich: Entdecken Sie diese lebendige Schweizer Stadt, ihr reiches kulturelles Erbe, Museen, Nachtleben und Gastronomie. Erkunden Sie Zürich mit dem Taxi."
+      }
+    },
+    "sujet": {
+      "fr": "Genève à Zurich",
+      "en": "Geneva to Zurich",
+      "de": "Genf nach Zürich"
+    },
+    "description": {
+      "fr": "Zurich : Explorez cette ville suisse dynamique, son riche patrimoine culturel, ses musées, sa vie nocturne et sa scène gastronomique. Découvrez Zurich en taxi.",
+      "en": "Zurich: Explore this vibrant Swiss city, its rich cultural heritage, museums, nightlife, and gastronomy. Discover Zurich by taxi.",
+      "de": "Zürich: Entdecken Sie diese lebendige Schweizer Stadt, ihr reiches kulturelles Erbe, Museen, Nachtleben und Gastronomie. Erkunden Sie Zürich mit dem Taxi."
+    },
+    "titles": {
+      "fr": "Taxi Genève Zurich : Transferts Sans Souci",
+      "en": "Geneva Taxi Zurich: Worry-Free Transfers",
+      "de": "Taxi Genf Zürich: Sorglose Transfers"
+    },
+    "contentFiles": {
+      "fr": "destinations/zurich.mdx",
+      "en": "destinations/zurich.en.mdx",
+      "de": "destinations/zurich.de.mdx"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+@reference "../../tailwind.css";
+
+@layer base {
+  .dest h1 {
+    @apply mt-2 text-2xl md:text-4xl font-semibold text-gray-800  dark:text-white;
+  }
+  .dest h2 {
+    @apply mt-4 sm:text-lg md:text-xl xl:text-2xl font-semibold text-gray-800 dark:text-white;
+  }
+  .dest h3 {
+    @apply mt-4 sm:text-lg md:text-xl xl:text-2xl font-semibold text-gray-800 dark:text-white;
+  }
+  .dest p {
+    @apply mt-2;
+  }
+  .dest ul {
+    @apply pl-5 md:pl-10 list-disc;
+  }
+  .dest a {
+    @apply text-blue-800 dark:text-sky-400 underline hover:text-blue-400;
+  }
+}
